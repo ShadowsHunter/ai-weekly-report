@@ -186,7 +186,7 @@ export default function Home() {
             value={content}
             onChange={(e) => setContent(e.target.value)}
             placeholder="比如：完成了用户模块开发，修了3个bug，参加了需求评审会..."
-            className="w-full h-32 p-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"
+            className="w-full h-32 p-3 border border-gray-200 rounded-xl text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"
           />
           <div className="text-xs text-gray-400 mt-2 text-right">
             {content.length} 字
