@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1242 1660" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.25)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0.08)"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1242" height="1660" fill="url(#bg)"/>
+  
+  <!-- 装饰 -->
+  <circle cx="100" cy="200" r="300" fill="white" opacity="0.04"/>
+  <circle cx="1142" cy="1460" r="350" fill="white" opacity="0.04"/>
+  <circle cx="621" cy="830" r="500" fill="white" opacity="0.03"/>
+
+  <!-- 顶部大 emoji -->
+  <text x="621" y="320" text-anchor="middle" font-size="140">📝</text>
+
+  <!-- 主标题 -->
+  <text x="621" y="480" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="bold">周报再也不用写了！</text>
+
+  <!-- 副标题 -->
+  <text x="621" y="570" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="44" opacity="0.85">打工人 AI 神器 · 30秒搞定周报日报</text>
+
+  <!-- 手机模拟框 -->
+  <rect x="221" y="660" width="800" height="520" rx="40" fill="url(#card)" stroke="white" stroke-opacity="0.2" stroke-width="2"/>
+  
+  <!-- 模拟：选项按钮 -->
+  <rect x="281" y="710" width="140" height="56" rx="28" fill="white" opacity="0.9"/>
+  <text x="351" y="746" text-anchor="middle" fill="#6366f1" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="bold">📅 周报</text>
+  <rect x="435" y="710" width="140" height="56" rx="28" fill="white" opacity="0.3"/>
+  <text x="505" y="746" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22">📝 日报</text>
+  <rect x="589" y="710" width="140" height="56" rx="28" fill="white" opacity="0.3"/>
+  <text x="659" y="746" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22">📊 月报</text>
+
+  <!-- 模拟：输入框 -->
+  <rect x="281" y="790" width="680" height="120" rx="16" fill="white" opacity="0.15"/>
+  <text x="311" y="830" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="24" opacity="0.5">输入你的工作内容...</text>
+  <text x="311" y="870" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="26">完成了用户模块开发，修了3个bug</text>
+
+  <!-- 模拟：生成按钮 -->
+  <rect x="281" y="930" width="680" height="64" rx="32" fill="white" opacity="0.95"/>
+  <text x="621" y="972" text-anchor="middle" fill="#6366f1" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="bold">✨ 生成报告</text>
+
+  <!-- 模拟：生成结果预览 -->
+  <rect x="281" y="1016" width="680" height="130" rx="16" fill="white" opacity="0.12"/>
+  <text x="311" y="1056" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold">✅ 本周完成事项</text>
+  <text x="311" y="1090" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18" opacity="0.7">🚀 主导用户登录模块开发...</text>
+  <text x="311" y="1120" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18" opacity="0.7">🔧 修复 3 个线上 Bug...</text>
+
+  <!-- 功能卖点 -->
+  <rect x="181" y="1270" width="280" height="100" rx="20" fill="white" opacity="0.2"/>
+  <text x="321" y="1310" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="36">💻</text>
+  <text x="321" y="1350" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22">互联网黑话风</text>
+
+  <rect x="481" y="1270" width="280" height="100" rx="20" fill="white" opacity="0.2"/>
+  <text x="621" y="1310" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="36">🏛️</text>
+  <text x="621" y="1350" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22">体制内公文风</text>
+
+  <rect x="781" y="1270" width="280" height="100" rx="20" fill="white" opacity="0.2"/>
+  <text x="921" y="1310" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="36">🌍</text>
+  <text x="921" y="1350" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22">外企中英风</text>
+
+  <!-- 底部标签 -->
+  <text x="621" y="1480" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="28" opacity="0.6">免费使用 · 无需注册 · 打开即用</text>
+
+  <!-- 底部品牌 -->
+  <text x="621" y="1560" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22" opacity="0.35">🦐 Powered by 汪仔虾</text>
+</svg>
