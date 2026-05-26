@@ -2,6 +2,7 @@
 
 import { NextRequest, NextResponse } from 'next/server';
 import { generateReport } from '@/lib/deepseek';
+import { track } from '@vercel/analytics/server';
 
 export async function POST(request: NextRequest) {
   try {
@@ -49,6 +50,18 @@ export async function POST(request: NextRequest) {
       templateStyle,
       tone
     });
+
+    // 记录生成事件（统计用）
+    try {
+      await track('report_generated', {
+        reportType,
+        templateStyle,
+        tone,
+        success: result.success
+      });
+    } catch {
+      // 统计失败不影响主流程
+    }
 
     if (!result.success) {
       return NextResponse.json({
