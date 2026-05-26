@@ -92,8 +92,11 @@ export default function Home() {
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <div className="text-center mb-6">
+          <div className="flex justify-center mb-3">
+            <img src="/logo.svg" alt="Logo" className="w-16 h-16 rounded-2xl shadow-lg" />
+          </div>
           <h1 className="text-2xl font-bold text-gray-800 mb-2">
-            📝 周报生成器
+            周报生成器
           </h1>
           <p className="text-sm text-gray-600">
             打工人的 AI 神器，30 秒搞定周报

@@ -15,7 +15,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "周报生成器 - 打工人的 AI 神器",
-  description: "30秒搞定周报日报，支持多种模板风格和语气调节",
+  description: "30秒搞定周报日报，支持多种模板风格和语气调节，一键复制到飞书钉钉",
+  openGraph: {
+    title: "AI 周报生成器 - 打工人的周报神器",
+    description: "30秒搞定周报日报，4种模板风格 · 3种语气 · 一键复制",
+    images: ["/og-image.svg"],
+    type: "website",
+  },
 };
 
 export default function RootLayout({

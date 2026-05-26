@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.2)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0.05)"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- 装饰圆 -->
+  <circle cx="100" cy="100" r="200" fill="white" opacity="0.05"/>
+  <circle cx="1100" cy="530" r="250" fill="white" opacity="0.05"/>
+  <!-- 主标题 -->
+  <text x="600" y="240" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="bold">📝 AI 周报生成器</text>
+  <!-- 副标题 -->
+  <text x="600" y="310" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="32" opacity="0.85">打工人的周报神器 · 30秒搞定周报日报</text>
+  <!-- 功能标签 -->
+  <rect x="340" y="370" width="130" height="44" rx="22" fill="white" opacity="0.2"/>
+  <text x="405" y="399" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18">📅 周报</text>
+  <rect x="490" y="370" width="130" height="44" rx="22" fill="white" opacity="0.2"/>
+  <text x="555" y="399" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18">📝 日报</text>
+  <rect x="640" y="370" width="130" height="44" rx="22" fill="white" opacity="0.2"/>
+  <text x="705" y="399" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18">📊 月报</text>
+  <!-- 底部说明 -->
+  <text x="600" y="480" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="22" opacity="0.6">4种模板风格 · 3种语气 · 一键复制</text>
+  <!-- 底部品牌 -->
+  <text x="600" y="560" text-anchor="middle" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="18" opacity="0.4">🦐 Powered by 汪仔虾</text>
+</svg>
